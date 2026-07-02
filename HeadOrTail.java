@@ -22,5 +22,13 @@ public class HeadOrTail {
 
         System.out.println();
         System.out.println("Heads: " + heads + ", Tails: " + tails);
+
+        if (heads > tails) {
+            System.out.println("You won!");
+        } else if (tails > heads) {
+            System.out.println("You lost!");
+        } else {
+            System.out.println("It's a draw!");
+        }
     }
 }
